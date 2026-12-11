@@ -16,10 +16,10 @@
 
 ```bash
 # Show what would be deleted (safe, deletes nothing)
-./cleanup_old_ios_runtimes.sh --min-ios-version 26.5 --dry-run
+./scripts/cleanup_old_ios_runtimes.sh --min-ios-version 26.5 --dry-run
 
 # Actually delete
-./cleanup_old_ios_runtimes.sh --min-ios-version 26.5
+./scripts/cleanup_old_ios_runtimes.sh --min-ios-version 26.5
 ```
 
 - `--min-ios-version <version>` — required; e.g. `26.5` deletes all runtimes below 26.5.
